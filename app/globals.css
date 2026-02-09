@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+  --hm-red: #E50010;
+  --hm-blue: #0066CC;
+  --hm-gray: #767676;
+  --hm-light-gray: #F4F4F4;
+  --hm-border: #E5E5E5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-hm-red: var(--hm-red);
+  --color-hm-blue: var(--hm-blue);
+  --color-hm-gray: var(--hm-gray);
+  --color-hm-light-gray: var(--hm-light-gray);
+  --color-hm-border: var(--hm-border);
+  --font-sans: var(--font-hk-grotesk);
+}
+
+@font-face {
+  font-family: 'HK Grotesk';
+  src: url('https://cdn.jsdelivr.net/gh/nicholasdnguyen/hk-grotesk@master/HKGrotesk-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HK Grotesk';
+  src: url('https://cdn.jsdelivr.net/gh/nicholasdnguyen/hk-grotesk@master/HKGrotesk-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HK Grotesk';
+  src: url('https://cdn.jsdelivr.net/gh/nicholasdnguyen/hk-grotesk@master/HKGrotesk-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'HK Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mobile-first container */
+.mobile-container {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  position: relative;
+  background: white;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Safe area spacing */
+.safe-area-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* H&M Typography */
+.hm-heading {
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.hm-body {
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+
+/* Hide scrollbar but keep functionality */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
