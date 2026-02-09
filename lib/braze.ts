@@ -160,7 +160,7 @@ export function requestContentCardsRefresh(): void {
  */
 export function subscribeToContentCards(
   callback: (cards: braze.Card[]) => void
-): braze.Unsubscribe | null {
+): (() => void) | null {
   if (initialized && braze.isInitialized()) {
     return braze.subscribeToContentCardsUpdates(callback);
   }
