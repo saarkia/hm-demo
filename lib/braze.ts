@@ -159,8 +159,8 @@ export function requestContentCardsRefresh(): void {
  * Subscribe to Content Cards updates
  */
 export function subscribeToContentCards(
-  callback: (cards: braze.Card[]) => void
-): (() => void) | null {
+  callback: (cards: braze.ContentCards) => void
+) {
   if (initialized && braze.isInitialized()) {
     return braze.subscribeToContentCardsUpdates(callback);
   }
